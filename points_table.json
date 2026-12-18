@@ -1,0 +1,28 @@
+{
+  "_comment": "Ranges and points from Table 3 of the article. Bounds are inclusive. Figure 1 of the article shows slightly different cut-offs (age 65-100, HR 90-130 and 131-150, temperature 37-39, SpO2 <97%); this table follows Table 3, the regression output.",
+  "source": "Negreiros et al. World J Emerg Med 2026;17(2):154-161, Table 3. https://doi.org/10.5847/wjem.j.1920-8642.2026.036",
+  "variables": {
+    "age": {"unit": "years", "ranges": [
+      {"min": 18, "max": 65, "points": 0},
+      {"min": 66, "max": 100, "points": 1}]},
+    "sex": {"female": 0, "male": 0.3},
+    "systolic_bp": {"unit": "mmHg", "ranges": [
+      {"min": 60, "max": 110, "points": 1},
+      {"min": 111, "max": 235, "points": 0}]},
+    "respiratory_rate": {"unit": "breaths/min", "ranges": [
+      {"min": 7, "max": 20, "points": 0},
+      {"min": 21, "max": 37, "points": 1},
+      {"min": 38, "max": 50, "points": 1}]},
+    "oxygen_saturation": {"unit": "%", "ranges": [
+      {"min": 55, "max": 97, "points": 1},
+      {"min": 98, "max": 100, "points": 0}]},
+    "temperature": {"unit": "degrees C", "decimals": 1, "ranges": [
+      {"min": 32.0, "max": 35.0, "points": 0.2},
+      {"min": 35.1, "max": 37.0, "points": 0},
+      {"min": 37.1, "max": 39.0, "points": 1}]},
+    "heart_rate": {"unit": "beats/min", "ranges": [
+      {"min": 32, "max": 90, "points": 0},
+      {"min": 91, "max": 130, "points": 1},
+      {"min": 131, "max": 155, "points": 3}]}
+  }
+}
